@@ -21,7 +21,7 @@ jobs:
 
       - name: 'Slash Command Dispatch'
         id: 'slash_command'
-        uses: 'peter-evans/slash-command-dispatch@40877f718dce0101edfc7aea2b3800cc192f9ed5'
+        uses: 'peter-evans/slash-command-dispatch@ad5895abeb40d2d987cb86ec89aecdb9aa68ade6'
         with:
           token: '${{ secrets.GITHUB_TOKEN }}'
           commands: 'patch'
